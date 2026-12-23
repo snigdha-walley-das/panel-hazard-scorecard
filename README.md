@@ -1,4 +1,4 @@
-# panel-hazard-scorecard# panel-hazard-scorecard
+# panel-hazard-scorecard
 # Longitudinal Credit Risk & Panel Hazard Scorecard
 
 **Author:** Snigdha Das, Ph.D.  
